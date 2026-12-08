@@ -1,0 +1,14 @@
+/upstream_vidu_s3/
+/models/
+/outputs/
+/.venv/
+/.staging/
+/.hf_upload_staging/
+/.ai_project.md
+/.ai_memory.md
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.video_tmp.mp4
+.pytest_cache/
+.DS_Store

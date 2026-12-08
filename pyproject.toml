@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vidu-s3-mlx"
+version = "0.1.0"
+description = "Native Apple Silicon MLX port of Vidu S3 (Phase 1: Editing Mini + extensible core)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mlx>=0.29.0",
+  "numpy>=1.26",
+  "transformers>=4.57.1,<5.0",
+  "safetensors>=0.4.3",
+  "huggingface-hub>=0.34,<1.0",
+  "pillow>=10",
+  "av>=14",
+  "soundfile>=0.12",
+  "pyyaml>=6",
+]
+
+[project.scripts]
+vidu-s3-mlx = "vidu_s3_mlx.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vidu_s3_mlx*"]
